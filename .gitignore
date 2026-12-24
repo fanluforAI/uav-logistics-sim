@@ -16,3 +16,5 @@ __pycache__/
 *.out
 a.out
 *.dSYM/
+app
+C++17练习/**/helloworld
