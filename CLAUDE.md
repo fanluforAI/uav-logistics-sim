@@ -29,7 +29,8 @@
 | `02-环境安装记录.md` | VMware VM、ROS 2/Gazebo 安装、用法、踩坑 |
 | `03-企业对齐技术栈.md` | 企业技术栈分层、工作流、学习顺序、面试口径 |
 | `04-轻量版工作流.md` | 个人轻量版工作流 |
-| `06-W2-C++学习计划.md` | **当前执行计划**：最小可用集、7 天排期、资源、打卡、踩坑 |
+| `06-W2-C++学习计划.md` | **当前执行计划**：最小可用集、7 天排期、资源、打卡、踩坑；D1 ✅（2026-12-24） |
+| `07-3DGS-NeRF辅线.md` | **周末轻量辅线**：门控规则、4 个周末档（相机模型→NeRF/3DGS→COLMAP→Colab demo）、P2-W9 平山村 3DGS、P3-W14 调研 |
 | `05-每周打卡.md` | 待建（每周任务勾选 / 复盘） |
 
 ## 当前状态（2026-12-24）
@@ -41,8 +42,9 @@
   - vmrun：`/Applications/VMware Fusion.app/Contents/Library/vmrun`
   - apt 用清华 `ubuntu-ports` 源；ROS 2 用清华源（keyring `/usr/share/keyrings/ros-archive-keyring.gpg`）
   - 踩坑见 `02-环境安装记录.md` 第四节
-- ⏳ **W2 进行中**：C++17 基础 + CMake 小工具 → 详见 `06-W2-C++学习计划.md`（D1 从 2026-12-24 起）
+- ⏳ **W2 进行中**：C++17 基础 + CMake 小工具 → 详见 `06-W2-C++学习计划.md`（D1 ✅ 多文件 swap 跑通；下一步 D2 类/继承/多态）
   - 学习顺序：先 2–3 天最小地基 → 立刻上手 W2 小工具 → 卡了再查；不刷 314 集
+  - ⏳ **3DGS/NeRF 辅线**：周末 2–3 h 轻量档，主线不过关就砍 → 详见 `07-3DGS-NeRF辅线.md`
   - W1 的 Python CSV 小脚本（`scripts/waypoints_distance.py`）**延后**：等平山村 3DGS 做完再结合案例做
   - Linux 常用命令不专门练，用到再查
 - 待建：`05-每周打卡.md`、仓库骨架（`scenes/ launch/ scripts/ results/ docker/ .github/`，按需）
