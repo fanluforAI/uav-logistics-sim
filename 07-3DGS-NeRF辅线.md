@@ -12,7 +12,7 @@ status: 轻量辅线（周末档 2–3 h/周）
 # 3DGS / NeRF 辅线计划（周末轻量档）
 
 > **定位**：主线（美团无人机仿真：C++ / ROS 2 / Gazebo / PX4）之外的 **20% 辅线**；差异化亮点 & CV × 城乡规划结合点。
-> **目标**：P2-W9 用平山村数据做 3DGS 重建；P3-W14 产出调研报告 + 小原型。
+> **目标**：P2-W9 用深大校园数据做 3DGS 重建；P3-W14 产出调研报告 + 小原型。
 > **原则**：**不动主线；主线不过关就砍辅线；只在周末固定档；先用工具，后补理论；不折腾重型 GPU 环境。**
 
 ---
@@ -56,7 +56,7 @@ status: 轻量辅线（周末档 2–3 h/周）
 
 ### P2 场景期 · 并线（W9：2/18 → 2/24）
 - 与 W9「3D-GloBFP + DEM + OSM → 简化模型」**互补**：GIS 模型给 Gazebo 物理/碰撞；3DGS 给视觉真实感/重建展示
-- 产出：平山村数据 → COLMAP → 3DGS 重建 → 对比图 + README 小节（可选技术博客 1 篇）
+- 产出：深大校园数据 → COLMAP → 3DGS 重建 → 对比图 + README 小节（可选技术博客 1 篇）
 
 ### P3 冲刺期 · 调研（W14：3/25 → 3/31）
 - 前沿调研：**3DGS/NeRF 城市级**（CityGaussianV2、UrbanQGS 等）、**生成式场景**（文本→3D 资产、LLM/程序化布局、世界模型/神经仿真、资产材质生成）、**Sim2Real**
@@ -71,7 +71,7 @@ status: 轻量辅线（周末档 2–3 h/周）
 - [ ] 档② NeRF 概念 + 3DGS 原论文 → 对比表
 - [ ] 档③ COLMAP / SfM 流程 + Nerfstudio 教程
 - [ ] 档④ Colab 跑通 demo（ship / garden）
-- [ ] P2-W9 平山村 3DGS 重建 + 对比图
+- [ ] P2-W9 深大校园 3DGS 重建 + 对比图
 - [ ] P3-W14 调研报告（2 页）+ 小原型 demo
 
 ---
@@ -85,7 +85,7 @@ status: 轻量辅线（周末档 2–3 h/周）
 | NeRF 概念 | Two Minute Papers：NeRF；Yannic Kilcher：NeRF paper explained；NeRF 官方项目页视频；B 站「NeRF 原理 / 体渲染 ray marching」 |
 | 3DGS | 原论文 Kerbl et al. 2023（repo `graphdeco-inria/gaussian-splatting` 项目页 video）；Two Minute Papers：3D Gaussian Splatting；B 站搜「3D Gaussian Splatting 论文精读」；nerfstudio / gsplat |
 | COLMAP / 工具 | nerfstudio docs + YouTube（`ns-process-data` → `ns-train`）；搜 `COLMAP tutorial`；SuperSplat / PlayCanvas viewer |
-| 数据集 | Mip-NeRF 360（`ship` / `garden` 小场景）、Tanks & Temples；后期用平山村自采数据 |
+| 数据集 | Mip-NeRF 360（`ship` / `garden` 小场景）、Tanks & Temples；后期用深大校园自采数据 |
 | 生成式场景（W14） | DreamFusion / Magic3D / TripoSR；Infinigen / ProcTHOR / Holodeck；Cosmos / GAIA-1 / UniSim |
 
 ---
