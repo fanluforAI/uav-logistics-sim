@@ -20,21 +20,39 @@ void printStudent(const Student *s) // const 修饰无法修改指针内部的�
     cout << "name: " << s->name << ", age: " << s->age << endl;
 }
 
-int * func(){
-    return new int(10); // 返回一个动态分配的整数指针
-}
+class StudentClass
+{
+public:
+    void Get_name(string name)
+    {
+        this->name = name;
+    }
+    void Print_name()
+    {
+        cout << "name: " << name << endl;
+    }
+    void Get_Idol(string Idol)
+    {
+        this->Idol = Idol;
+    }
+    
+    void Print_Age()
+    {
+        cout  << " age: " << age << endl;
+    }
+private:
+    string name;
+    int age = 18;
+    string Idol;
+};
+
 int main()
 {
-    
-    Student s1;
-    s1.name = "Tom";
-    s1.age = 18;
-    printStudent(&s1);
-    cout << "name: " << s1.name << ", age: " << s1.age << endl;
-    int *p = func();
-    cout << "*p: " << *p << endl;
-    cout << "p location is :" << (long long)p << endl;
-    
+    StudentClass s;
+    s.Get_name("JACK");
+    s.Get_Idol("Bob");
+    s.Print_name();
+    s.Print_Age();
     return 0;
 
 }
